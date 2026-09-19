@@ -9,7 +9,7 @@ Use this skill to establish who you are, which space you are working in, who els
 
 ## Prerequisite
 
-The Vaiz MCP server (`https://api.vaiz.com/mcp`) must be connected in Cursor and authorized with OAuth. If tools are missing or return an authorization error, open **Cursor Settings → Tools & MCPs** and authenticate the Vaiz server. This skill does not replace that step.
+The Vaiz MCP server (`https://api.vaiz.com/mcp`) must be connected in Claude Code and authorized with OAuth. If tools are missing or return an authorization error, run `/mcp`, select **Vaiz**, and complete the sign-in. This skill does not replace that step.
 
 ## Connection and identity
 

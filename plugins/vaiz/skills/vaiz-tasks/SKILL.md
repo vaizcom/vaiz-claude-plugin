@@ -9,7 +9,7 @@ Tasks live on boards; boards belong to projects. A task is identified either by 
 
 ## Prerequisite
 
-The Vaiz MCP server (`https://api.vaiz.com/mcp`) must be connected in Cursor and authorized with OAuth. If tools are missing or return an authorization error, open **Cursor Settings → Tools & MCPs** and authenticate the Vaiz server.
+The Vaiz MCP server (`https://api.vaiz.com/mcp`) must be connected in Claude Code and authorized with OAuth. If tools are missing or return an authorization error, run `/mcp`, select **Vaiz**, and complete the sign-in.
 
 ## Finding tasks
 

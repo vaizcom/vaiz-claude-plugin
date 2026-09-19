@@ -9,7 +9,7 @@ Vaiz can attach GitHub branches, pull requests, and commits to a task or to a Sp
 
 ## Prerequisite
 
-The Vaiz MCP server (`https://api.vaiz.com/mcp`) must be connected in Cursor and authorized with OAuth, and the space must have the GitHub integration configured by a space admin. If `get_github_repositories` returns nothing, the integration is not set up — tell the user instead of retrying.
+The Vaiz MCP server (`https://api.vaiz.com/mcp`) must be connected in Claude Code and authorized with OAuth (run `/mcp` to sign in), and the space must have the GitHub integration configured by a space admin. If `get_github_repositories` returns nothing, the integration is not set up — tell the user instead of retrying.
 
 ## Flow
 

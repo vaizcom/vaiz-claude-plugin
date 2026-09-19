@@ -9,7 +9,7 @@ Files in Vaiz are always attached to an entity: a task, a milestone, or a docume
 
 ## Prerequisite
 
-The Vaiz MCP server (`https://api.vaiz.com/mcp`) must be connected in Cursor and authorized with OAuth. Local uploads also require the ability to run an HTTP request (for example `curl` in the terminal).
+The Vaiz MCP server (`https://api.vaiz.com/mcp`) must be connected in Claude Code and authorized with OAuth (run `/mcp` to sign in). Local uploads also require the ability to run an HTTP request (for example `curl` in the terminal).
 
 ## Uploading a local file
 

@@ -9,7 +9,7 @@ Space Memory is the shared, long-lived knowledge base of a Vaiz space. This skil
 
 ## Prerequisite
 
-The Vaiz MCP server (`https://api.vaiz.com/mcp`) must be connected in Cursor and authorized with OAuth. This skill does not replace authentication: if the Vaiz tools are missing or return an authorization error, open **Cursor Settings → Tools & MCPs** and authenticate the Vaiz server first.
+The Vaiz MCP server (`https://api.vaiz.com/mcp`) must be connected in Claude Code and authorized with OAuth. This skill does not replace authentication: if the Vaiz tools are missing or return an authorization error, run `/mcp`, select **Vaiz**, and complete the sign-in first.
 
 ## When to use
 
@@ -70,11 +70,11 @@ Prefer `create_devlog` when closing a session. Provide:
 - `relatedGitHubEntities` — pull requests, issues, commits, or branches touched;
 - a stable `idempotencyKey` — reuse the exact same key when retrying after a failure so the Devlog is not written twice.
 
-Set `clientName` to `Cursor`. Leave `linkGitHubEntitiesToRelatedTasks` at `false` unless the same code link genuinely belongs on every related task.
+Set `clientName` to `Claude Code`. Leave `linkGitHubEntitiesToRelatedTasks` at `false` unless the same code link genuinely belongs on every related task.
 
 ### Single record: `create_memory`
 
-Use `create_memory` for one durable record outside a Devlog — for example a `Convention` agreed in a review, or a `Decision` made before any code is written. Give it a kind, a clear title, the body, and any related tasks, project, tags, and GitHub entities. Set `clientName` to `Cursor`.
+Use `create_memory` for one durable record outside a Devlog — for example a `Convention` agreed in a review, or a `Decision` made before any code is written. Give it a kind, a clear title, the body, and any related tasks, project, tags, and GitHub entities. Set `clientName` to `Claude Code`.
 
 ### What not to store
 

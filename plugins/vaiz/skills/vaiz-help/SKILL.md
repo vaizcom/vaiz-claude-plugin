@@ -9,7 +9,7 @@ The Vaiz MCP server exposes read-only resources alongside its tools: system help
 
 ## Prerequisite
 
-The Vaiz MCP server (`https://api.vaiz.com/mcp`) must be connected in Cursor and authorized with OAuth.
+The Vaiz MCP server (`https://api.vaiz.com/mcp`) must be connected in Claude Code and authorized with OAuth (run `/mcp` to sign in).
 
 ## Two sources of truth
 

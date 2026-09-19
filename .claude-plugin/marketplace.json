@@ -1,0 +1,14 @@
+{
+  "name": "vaiz",
+  "description": "Connect Claude Code to your Vaiz workspace over remote MCP with OAuth.",
+  "owner": { "name": "Vaiz Ltd.", "email": "mail@vaiz.com", "url": "https://vaiz.com" },
+  "plugins": [
+    {
+      "name": "vaiz",
+      "source": "./plugins/vaiz",
+      "description": "Vaiz tasks, boards, documents, Space Memory, and GitHub links in Claude Code via remote MCP and OAuth.",
+      "category": "productivity",
+      "tags": ["vaiz", "mcp", "project-management", "tasks", "documents", "space-memory", "oauth"]
+    }
+  ]
+}
