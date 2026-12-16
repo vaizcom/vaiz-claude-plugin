@@ -2,11 +2,13 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "vaiz",
   "displayName": "Vaiz",
-  "version": "1.0.0",
-  "description": "Connect Claude Code to your Vaiz workspace: tasks, boards, documents, Space Memory, and GitHub links via remote MCP with OAuth.",
+  "version": "1.2.0",
+  "description": "Connect Claude Code to your Vaiz workspace: tasks, boards, documents, milestones, automations, AI agents, analytics, Space Memory, and GitHub/GitLab links via remote MCP with OAuth.",
   "author": { "name": "Vaiz Ltd.", "email": "mail@vaiz.com", "url": "https://vaiz.com" },
   "homepage": "https://vaiz.com",
   "repository": "https://github.com/vaizcom/vaiz-claude-plugin",
   "license": "MIT",
-  "keywords": ["vaiz", "mcp", "project-management", "tasks", "documents", "space-memory", "oauth", "claude-code"]
+  "privacyPolicyUrl": "https://vaiz.com/legal/privacy-policy",
+  "icon": "./assets/icon.png",
+  "keywords": ["vaiz", "mcp", "project-management", "tasks", "documents", "space-memory", "oauth", "claude-code", "automations", "ai-agents", "analytics", "github", "gitlab"]
 }

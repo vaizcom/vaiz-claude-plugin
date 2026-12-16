@@ -6,9 +6,9 @@
     {
       "name": "vaiz",
       "source": "./plugins/vaiz",
-      "description": "Vaiz tasks, boards, documents, Space Memory, and GitHub links in Claude Code via remote MCP and OAuth.",
+      "description": "Vaiz tasks, boards, documents, milestones, automations, AI agents, analytics, Space Memory, and GitHub/GitLab links in Claude Code via remote MCP and OAuth.",
       "category": "productivity",
-      "tags": ["vaiz", "mcp", "project-management", "tasks", "documents", "space-memory", "oauth"]
+      "tags": ["vaiz", "mcp", "project-management", "tasks", "documents", "space-memory", "oauth", "automations", "ai-agents", "analytics", "github", "gitlab"]
     }
   ]
 }
