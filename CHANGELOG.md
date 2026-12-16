@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.3
+
+- The plugin README now says in plain words what the Vaiz tools can change: send comments and invitations, permanently delete boards, documents, comments, time entries, and automations, change member roles and deactivate members, and start AI agents. It no longer promises that Claude always confirms first.
+
 ## 1.2.2
 
 - Rewrote the plugin README for the Claude directory listing: what the plugin does, how to use it, and what data it sends, with no install or sign-in commands.

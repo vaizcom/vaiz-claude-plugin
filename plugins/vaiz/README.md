@@ -6,7 +6,16 @@ Plan and track your team's work in Vaiz from a conversation with Claude: tasks, 
 
 Connect your Vaiz account when Claude asks, then describe what you need. Ask Claude to show your open tasks, create or update a task, set up a project with its boards, write or edit a document, or record a decision in Space Memory. Claude can also link GitHub and GitLab branches, pull or merge requests, and commits to tasks, build board automations, work with Vaiz AI agents, and answer reporting questions such as who completed what and how many hours were tracked.
 
-Before Claude deletes, archives, or starts an AI agent, it asks you to confirm.
+## What the Vaiz tools can change
+
+The plugin connects Claude to the Vaiz connector, whose tools act with your own Vaiz permissions:
+
+- Send and publish: post comments that notify mentioned people, and invite new members by email.
+- Delete: permanently delete boards, documents, comments, time entries, and automations. Deleted items cannot be restored. Tasks, projects, milestones, documents, boards, and memories can also be archived and restored instead.
+- Change access: change a member's role in a space and deactivate or reactivate members, which needs Manager or Owner rights.
+- Start AI agents: assigning or mentioning a Vaiz AI agent starts an agent run that can edit tasks and spends AI credits.
+
+The skills tell Claude to prefer archiving over deleting and to check with you before these changes.
 
 ## Skills
 
