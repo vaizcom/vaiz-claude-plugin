@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.2
+
+- Rewrote the plugin README for the Claude directory listing: what the plugin does, how to use it, and what data it sends, with no install or sign-in commands.
+
 ## 1.2.1
 
 - The `vaiz-files` skill no longer names example image files, so the Claude directory review counts only the plugin icon.

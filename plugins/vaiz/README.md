@@ -1,28 +1,28 @@
-# Vaiz plugin
+# Vaiz
 
-Claude Code plugin package for [Vaiz](https://vaiz.com).
+Plan and track your team's work in Vaiz from a conversation with Claude: tasks, boards, projects, milestones, documents, files, and Space Memory.
 
-- `.mcp.json` points at the hosted Vaiz MCP server (`https://api.vaiz.com/mcp`, HTTP transport). Authentication is handled by OAuth in Claude Code (`/mcp`); no tokens are stored here.
-- `skills/` holds one skill per area of the Vaiz MCP tool set:
-  - `vaiz-memories` — Space Memory: task context, Devlogs, durable records, lifecycle-aware search
-  - `vaiz-tasks` — showing and querying tasks, creating (also from templates), editing, boards, blockers, archiving
-  - `vaiz-projects-milestones` — space setup, projects, boards, project history, milestones
-  - `vaiz-documents` — documents, fragment edits, and comments
-  - `vaiz-files` — uploading, attaching, and reading files
-  - `vaiz-workspace` — getting started, spaces, members, invitations, notifications, time tracking
-  - `vaiz-code-links` — GitHub and GitLab: linking branches, PRs/MRs, and commits, querying code changes
-  - `vaiz-automations` — board automations
-  - `vaiz-agents` — Vaiz AI agents and their runs
-  - `vaiz-analytics` — counts, breakdowns, history, cycle time, tracked hours
-  - `vaiz-safe-changes` — archiving instead of deleting, confirming destructive changes
-  - `vaiz-help` — built-in help articles and MCP resources
+## Use it
 
-Install it in Claude Code with:
+Connect your Vaiz account when Claude asks, then describe what you need. Ask Claude to show your open tasks, create or update a task, set up a project with its boards, write or edit a document, or record a decision in Space Memory. Claude can also link GitHub and GitLab branches, pull or merge requests, and commits to tasks, build board automations, work with Vaiz AI agents, and answer reporting questions such as who completed what and how many hours were tracked.
 
-```shell
-/plugin install vaiz --marketplace vaizcom/vaiz-claude-plugin
-```
+Before Claude deletes, archives, or starts an AI agent, it asks you to confirm.
 
-Privacy: https://vaiz.com/legal/privacy-policy
+## Skills
 
-See the [repository README](../../README.md) for installation and the manual fallback.
+- vaiz-tasks: showing, querying, creating, and editing tasks, also from templates
+- vaiz-projects-milestones: space setup, projects, boards, and milestones
+- vaiz-documents: documents, fragment edits, and comments
+- vaiz-files: uploading, attaching, and reading files
+- vaiz-memories: Space Memory, task context, and Devlogs
+- vaiz-code-links: GitHub and GitLab links and code changes
+- vaiz-automations: board automations
+- vaiz-agents: Vaiz AI agents and their runs
+- vaiz-analytics: counts, breakdowns, cycle time, and tracked hours
+- vaiz-workspace: spaces, members, notifications, and time tracking
+- vaiz-safe-changes: archiving instead of deleting and confirming risky changes
+- vaiz-help: built-in Vaiz help articles
+
+## Data
+
+The plugin sends what you ask Claude to read or change to your Vaiz account through the Vaiz connector at api.vaiz.com, and Claude sees only what your Vaiz account can see. Work created this way is stored in your Vaiz workspace like any other. The plugin stores nothing itself. Privacy policy: vaiz.com/legal/privacy-policy
