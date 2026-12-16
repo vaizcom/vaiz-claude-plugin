@@ -9,6 +9,6 @@
   "repository": "https://github.com/vaizcom/vaiz-claude-plugin",
   "license": "MIT",
   "privacyPolicyUrl": "https://vaiz.com/legal/privacy-policy",
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "keywords": ["vaiz", "mcp", "project-management", "tasks", "documents", "space-memory", "oauth", "claude-code", "automations", "ai-agents", "analytics", "github", "gitlab"]
 }
