@@ -16,7 +16,6 @@ Claude Code plugin package for [Vaiz](https://vaiz.com).
   - `vaiz-analytics` — counts, breakdowns, history, cycle time, tracked hours
   - `vaiz-safe-changes` — archiving instead of deleting, confirming destructive changes
   - `vaiz-help` — built-in help articles and MCP resources
-- `assets/vaiz-logo.png` is the plugin logo.
 
 Install it in Claude Code with:
 
