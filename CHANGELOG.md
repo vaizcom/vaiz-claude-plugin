@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.1
+
+- The `vaiz-files` skill no longer names example image files, so the Claude directory review counts only the plugin icon.
+
 ## 1.2.0
 
 Version aligned with the Vaiz ChatGPT/Codex and Cursor plugins.

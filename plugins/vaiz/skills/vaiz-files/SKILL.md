@@ -48,7 +48,7 @@ This is a heavy operation. Call it only when the user asks about a specific file
 
 ## Good habits
 
-- Name files descriptively (`login-flow-diagram.png`, not `image1.png`).
+- Give files descriptive names that say what they show, not generic ones like `file1`.
 - Prefer `upload_file_from_url` when the file already has a public URL.
 - Reuse the same `fileId` for both the body and a comment only if it really belongs in both places.
 
